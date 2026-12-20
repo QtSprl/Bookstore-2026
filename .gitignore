@@ -1,1 +1,13 @@
 requirements.md
+/build/
+/prework/
+/testcases/
+/test_output/
+/test_data/
+/code
+/src/main
+/tests
+*.dat
+*.idx
+*.o
+*.obj
